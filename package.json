@@ -1,0 +1,16 @@
+{
+  "description": "Low-variance spot crypto bot for make.fun predicted-crypto-week-02 (MPPM gamma=10). Dry-run by default.",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "license": "MIT",
+  "name": "steady-harbor-crypto",
+  "private": true,
+  "scripts": {
+    "dry-run": "ONCE=1 node src/bot.ts",
+    "start": "node src/bot.ts",
+    "test": "node --test 'test/*.test.ts'"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}
